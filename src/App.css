@@ -1,0 +1,58 @@
+:root {
+  --verde-oscuro: #1f4037;
+  --verde: #2c7744;
+  --gris-oscuro: #2f2f2f;
+  --gris-claro: #e0e0e0;
+  --blanco: #f9f9f9;
+  --fuente-griega: "Merriweather", serif;
+}
+
+/* === Reset básico === */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--blanco);
+  color: var(--gris-oscuro);
+}
+
+/* === Navbar horizontal === */
+.navbar {
+  background: linear-gradient(to right, var(--verde-oscuro), var(--verde));
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-family: var(--fuente-griega);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.navbar .brand {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar .links {
+  display: flex;
+  gap: 2rem; /* separación horizontal */
+}
+
+.navbar .links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar .links a:hover {
+  color: var(--gris-claro);
+}
+
+/* === Contenedor general === */
+#root {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  text-align: center;
+}
